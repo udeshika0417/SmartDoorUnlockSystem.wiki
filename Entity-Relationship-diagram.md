@@ -1,1 +1,0 @@
-![ERDiagram](https://user-images.githubusercontent.com/44387279/178681315-f4666453-26ca-46d7-9fc0-19af6f6713a5.png)
